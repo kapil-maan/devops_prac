@@ -1,13 +1,11 @@
-const express = require("express")
+const express = require("express");
+const app = express();
+const port = 3000;
 
-let app = express();
-app.use();
+app.get("/", (req, res) => {
+  res.send("build complete.......");
+});
 
-const port= 3000
-
-app.get("/", (req, res)=>{
-    res.send("build complete.......")
-}).listen(port, ()=>{
-    console.log("server started success!!!")
-})
-
+app.listen(port, () => {
+  console.log("server started success!!! on http://localhost:3000/");
+});
